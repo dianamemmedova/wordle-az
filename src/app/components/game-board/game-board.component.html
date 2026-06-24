@@ -1,0 +1,13 @@
+<div class="board-wrap mb-3">
+  <div
+    class="board-row"
+    *ngFor="let row of game.board(); let r = index"
+    [class.shake]="game.shakeRow() === r">
+    <div
+      class="cell"
+      *ngFor="let cell of row"
+      [class]="'cell cell--' + cell.state">
+      {{ cell.letter }}
+    </div>
+  </div>
+</div>

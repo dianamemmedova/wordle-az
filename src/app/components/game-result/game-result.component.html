@@ -1,0 +1,16 @@
+<div class="result-wrap mt-3 fade-in">
+  <div class="result-card" [class.won]="game.gameStatus() === 'won'" [class.lost]="game.gameStatus() === 'lost'">
+    <div class="result-icon">
+      {{ game.gameStatus() === 'won' ? '🎉' : '😔' }}
+    </div>
+    <h3 class="result-title">
+      {{ game.gameStatus() === 'won' ? 'Əlaaa!' : 'Növbəti dəfə!' }}
+    </h3>
+    <p class="result-sub">
+      {{ game.gameStatus() === 'won' ? 'Sözü tapdın!' : 'Söz: ' + game['targetWord']() }}
+    </p>
+    <button class="btn w-100 play-again-btn" (click)="game.newGame()">
+      <i class="fa-solid fa-rotate-right"></i> Yenidən oyna
+    </button>
+  </div>
+</div>

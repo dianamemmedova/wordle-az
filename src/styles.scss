@@ -1,1 +1,52 @@
 /* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --pink: #e91e8c;
+  --pink-dark: #c4187a;
+  --pink-light: #fce4f3;
+  --pink-soft: #fff0fa;
+  --gradient: linear-gradient(135deg, #e91e8c 0%, #ff6eb4 100%);
+  --shadow: 0 8px 32px rgba(233, 30, 140, 0.15);
+  --radius: 16px;
+  --green: #00c9a7;
+  --yellow: #ffb800;
+  --gray: #b0b0b0;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(160deg, #fff0fa 0%, #fce4f3 50%, #fff0fa 100%);
+  min-height: 100vh;
+}
+
+.fade-in { animation: fadeIn 0.4s ease; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes flip {
+  0% { transform: scaleY(1); }
+  50% { transform: scaleY(0); }
+  100% { transform: scaleY(1); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.shake { animation: shake 0.4s ease; }
+.bounce { animation: bounce 0.4s ease; }

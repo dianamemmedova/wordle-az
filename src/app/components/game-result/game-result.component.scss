@@ -1,0 +1,52 @@
+.result-card {
+  border-radius: var(--radius);
+  padding: 24px 20px;
+  text-align: center;
+  box-shadow: var(--shadow);
+
+  &.won {
+    background: linear-gradient(135deg, rgba(0,201,167,0.1), rgba(0,201,167,0.05));
+    border: 2px solid rgba(0,201,167,0.3);
+  }
+
+  &.lost {
+    background: linear-gradient(135deg, rgba(233,30,140,0.1), rgba(233,30,140,0.05));
+    border: 2px solid rgba(233,30,140,0.2);
+  }
+
+  .result-icon { font-size: 48px; margin-bottom: 10px; }
+
+  .result-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1a1a2e;
+    margin-bottom: 6px;
+  }
+
+  .result-sub {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 20px;
+  }
+}
+
+.play-again-btn {
+  background: var(--gradient);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 4px 16px rgba(233,30,140,0.35);
+  transition: all 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(233,30,140,0.45);
+    color: white;
+  }
+
+  i { margin-right: 6px; }
+}

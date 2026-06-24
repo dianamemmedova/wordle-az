@@ -1,0 +1,64 @@
+.keyboard-wrap {
+  background: white;
+  border-radius: var(--radius);
+    padding: 10px 12px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.keyboard-row {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  width: 100%;
+}
+
+.key-btn {
+  flex: 1;
+  height: 42px;
+  max-width: 36px;
+  padding: 0;
+  border-radius: 8px;
+  border: 1px solid #f0d0e8;
+  background: var(--pink-soft);
+  color: #1a1a2e;
+  font-size: 12px;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+  &:hover { background: var(--pink-light); }
+  &:active { transform: scale(0.95); }
+
+  &.key-wide {
+    flex: 1.8;
+    max-width: 54px;
+    background: linear-gradient(135deg, #e91e8c, #ff6eb4);
+    color: white;
+    border: none;
+    font-size: 10px;
+  }
+
+  &.key--correct {
+    background: var(--green);
+    color: white;
+    border-color: var(--green);
+  }
+
+  &.key--present {
+    background: var(--yellow);
+    color: white;
+    border-color: var(--yellow);
+  }
+
+  &.key--absent {
+    background: var(--gray);
+    color: white;
+    border-color: var(--gray);
+  }
+}

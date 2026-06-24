@@ -1,0 +1,12 @@
+<div class="keyboard-wrap mt-3">
+  <div class="keyboard-row" *ngFor="let row of game.keyboardRows">
+    <button
+      *ngFor="let key of row"
+      class="key-btn"
+      [class.key-wide]="key === 'ENTER' || key === '⌫'"
+      [class]="'key-btn key--' + getKeyState(key)"
+      (click)="onKey(key)">
+      {{ key }}
+    </button>
+  </div>
+</div>
